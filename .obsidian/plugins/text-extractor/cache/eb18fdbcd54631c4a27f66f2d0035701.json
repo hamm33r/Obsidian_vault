@@ -1,0 +1,1 @@
+{"path":"408/assets/进程调度相关细节/file-20260721194907650.png","text":"调 度 器 / 调 度 程 序 (scheduler) s e c e a 内 核 | 内 核 | 内 核 内 核 线 程 1| 线 程 2 | 线 程 3 线 程 n 调 度 程 序 (scheduler) 调 度 程 序 (scheduler) 不 支 持 内 核 级 线 程 的 操 作 系 统 , 调 度 程 序 的 处 理 对 象 是 进 程 支 持 内 核 级 线 程 的 操 作 系 统 , 调 度 程 序 的 处 理 对 象 是 内 核 线 程","libVersion":"0.5.0","langs":"chi_sim+eng"}

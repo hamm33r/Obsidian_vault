@@ -1,0 +1,1 @@
+{"path":"408/assets/进程通信/file-20260704214937760.png","text":"消 息 传 递 ( 间 接 通 信 方 式 ) 医 吊 亚 园 . 一 发 送 原 语 , send(A, msg) 2 一 进 程 Q 地 址 mss — o . 文 原 语 , receive(A, &msg) L 从 信 箱 A 拳 受 消 息 信 箱 & 信 箴 、 A 1l B 可 以 多 个 进 程 往 同 一 个 信 箱 send 消 息 , 也 可 以 多 个 进 程 从 同 一 个 信 箱 中 receive 消 息 内 存 间 接 通 信 方 式 , 以 “ 信 箱 “ 作 为 中 间 实 体 进 行 消 息 传 递 。","libVersion":"0.5.0","langs":"chi_sim+eng"}

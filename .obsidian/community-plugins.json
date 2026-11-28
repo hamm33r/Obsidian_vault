@@ -3,5 +3,8 @@
   "obsidian-custom-attachment-location",
   "obsidian-style-settings",
   "obsidian-excalidraw-plugin",
-  "advanced-rename-and-delete-handler"
+  "advanced-rename-and-delete-handler",
+  "omnisearch",
+  "cm-chs-patch",
+  "text-extractor"
 ]

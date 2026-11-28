@@ -1,0 +1,1 @@
+{"path":"408/assets/TCP拥塞控制/file-20261011225631317.png","text":"一 益 一 13RTT | ! __ _\\>| 一 道 计 算 n i RS 14RTT | ( cwnd=1+1=2 i 辜 | | 15RTT | 1 CWnd=2+2=4i ! ' | | | 16RTT | i cwnd=4+4=8 i 一 荣 8寸\\itZ、薯〕艺夏置更`_ 1 1 一 | | 一 E | 17RTT | P2 R T A} 圭 一 ) | — g2 Ak | TACK, 也 R 能 让 cwd+1 mmT| 1 - Wiy '\\I cwnd= = E ) | B R |","libVersion":"0.5.0","langs":"chi_sim+eng"}

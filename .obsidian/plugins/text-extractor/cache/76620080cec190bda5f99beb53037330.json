@@ -1,0 +1,1 @@
+{"path":"408/assets/虚拟文件系统和文件系统挂载/file-20260815225322457.png","text":"虚 拟 文 件 系 统 用 户 进 程 用 户 进 用 户 进 程 P1 程 P2 POSIX 标 准 接 口 open(x,y,z) 虚 拟 文 件 系 统 VFS 内 核 ( 文 件 衣 立 I 人 一 i UFS 文 件 NTFS 文 .FAT 文 系 统 件 系 统 片 系 统 虚 拟 文 件 系 统 的 特 点 : G 〇 ) 向 上 层 用 户 进 程 提 供 统 一 标 准 的 H 一 一 一 一 一 一 — > 系 统 调 用 接 口 , 屏 蔽 底 层 具 体 文 件 - E soma| | va","libVersion":"0.5.0","langs":"chi_sim+eng"}

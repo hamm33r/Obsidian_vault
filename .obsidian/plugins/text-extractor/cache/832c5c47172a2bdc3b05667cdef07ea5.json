@@ -1,0 +1,1 @@
+{"path":"408/assets/TCP报文段/file-20261011162937341.png","text":"TCP 段 格 式 (MSS 很 重 要 、 常 考 ) _-—_— M 位 o 8 16 24 31 火 厂 一 一 一 一 9 R i | 酶 万 五 皂 [ w o s [ “ ag “ 门 一 a 一 | wmdeme® | s 可 以 为 空 , 也 可 以 非 空 o i ] o 建 立 TCP 连 接 时 , 在 握 手 〇 、 妞i2蕴1壹】i中协商. ( Maximum Segment Size, 最 大 段 长 ) o 通 常 MSS 不 会 设 置 太 大 , 以 免 在 IP 层 被 分 片","libVersion":"0.5.0","langs":"chi_sim+eng"}
