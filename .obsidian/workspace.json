@@ -4,6 +4,28 @@
     "type": "split",
     "children": [
       {
+        "id": "d889602db92c68fb",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3014eff6c47386a3",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "高等数学/assets/大观/file-20260805174642933.pdf",
+                "page": 58,
+                "left": -26,
+                "top": 845,
+                "zoom": 0.4762144672890189
+              },
+              "icon": "lucide-file-text",
+              "title": "file-20260805174642933"
+            }
+          }
+        ]
+      },
+      {
         "id": "8bfb6c8642e585ed",
         "type": "tabs",
         "children": [
@@ -11,16 +33,14 @@
             "id": "0226ce43f813614e",
             "type": "leaf",
             "state": {
-              "type": "pdf",
+              "type": "markdown",
               "state": {
-                "file": "高等数学/assets/大观/file-20260805174642933.pdf",
-                "page": 58,
-                "left": -330,
-                "top": 223,
-                "zoom": 0.6752423169411814
+                "file": "高等数学/大观.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-file-text",
-              "title": "file-20260805174642933"
+              "icon": "lucide-file",
+              "title": "大观"
             }
           }
         ]
@@ -215,12 +235,12 @@
       "obsidian-excalidraw-plugin:新建绘图文件": false
     }
   },
-  "active": "0226ce43f813614e",
+  "active": "3014eff6c47386a3",
   "lastOpenFiles": [
     "高等数学/大观.md",
     "高等数学/assets/大观/file-20260805174642933.pdf",
+    "大观笔记.md",
     "Excalidraw/例13.21图.md",
-    "未命名.md",
     "高等数学/渐近线.md",
     "Excalidraw/数学大观.md",
     "Excalidraw/Drawing 2026-08-16 17.47.07.excalidraw.md",
