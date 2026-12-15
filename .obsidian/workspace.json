@@ -135,6 +135,22 @@
           }
         ],
         "currentTab": 2
+      },
+      {
+        "id": "eb9236dc83bbdb02",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f9ca908ba7097daa",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "新标签页"
+            }
+          }
+        ]
       }
     ],
     "direction": "vertical"
@@ -326,11 +342,12 @@
       "obsidian-excalidraw-plugin:新建绘图文件": false
     }
   },
-  "active": "29c7986a517eb526",
+  "active": "2cf70ec487acc201",
   "lastOpenFiles": [
+    "未命名.md",
+    "高等数学/大观.md",
     "高等数学/渐近线.md",
     "Excalidraw/数学大观.md",
-    "高等数学/大观.md",
     "Excalidraw/Drawing 2026-08-16 17.47.07.excalidraw.md",
     "高等数学/assets/大观/Drawing 2026-12-15 15.16.22.excalidraw.md",
     "高等数学/曲率.md",
@@ -361,7 +378,6 @@
     "高等数学/assets/不等式大合集",
     "高等数学/定积分性质.md",
     "高等数学/定积分求面积,体积,弧长,平均值.md",
-    "由二叉树的遍历序列构造二叉树.md",
     "assets/线性结构/file-20261107050606717.png",
     "assets/线性结构/file-20261107050549654.png",
     "assets/线性结构/file-20261107050225439.png",
