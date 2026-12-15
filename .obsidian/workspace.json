@@ -4,150 +4,23 @@
     "type": "split",
     "children": [
       {
-        "id": "78f6c6707780f473",
+        "id": "8bfb6c8642e585ed",
         "type": "tabs",
         "children": [
           {
-            "id": "70e0f8e5e09c0cb1",
+            "id": "0226ce43f813614e",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "pdf",
               "state": {
-                "file": "高等数学/大观.md",
-                "mode": "source",
-                "source": false
+                "file": "高等数学/assets/大观/file-20260805174642933.pdf",
+                "page": 58,
+                "left": -330,
+                "top": 223,
+                "zoom": 0.6752423169411814
               },
-              "icon": "lucide-file",
-              "title": "大观"
-            }
-          },
-          {
-            "id": "cced7d129bee5d1c",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "高等数学/大观.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "大观"
-            }
-          },
-          {
-            "id": "29c7986a517eb526",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "高等数学/大观.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "大观"
-            }
-          },
-          {
-            "id": "2c086ba119c06d65",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "高等数学/多元函数的可微.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "多元函数的可微"
-            }
-          },
-          {
-            "id": "a5574da5b958a7eb",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "高等数学/大观.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "大观"
-            }
-          },
-          {
-            "id": "a25996fa117acf1d",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "高等数学/凹凸函数的定义.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "凹凸函数的定义"
-            }
-          },
-          {
-            "id": "59dc61d98c36a84f",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "高等数学/大观.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "大观"
-            }
-          },
-          {
-            "id": "14b47663f27d9963",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "高等数学/求不定与定积分时的思路.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "求不定与定积分时的思路"
-            }
-          },
-          {
-            "id": "5557074d43599538",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "高等数学/区间再现公式.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "区间再现公式"
-            }
-          }
-        ],
-        "currentTab": 2
-      },
-      {
-        "id": "eb9236dc83bbdb02",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "f9ca908ba7097daa",
-            "type": "leaf",
-            "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "新标签页"
+              "icon": "lucide-file-text",
+              "title": "file-20260805174642933"
             }
           }
         ]
@@ -300,7 +173,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "高等数学/大观.md",
+                "file": "高等数学/assets/大观/file-20260805174642933.pdf",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -342,10 +215,11 @@
       "obsidian-excalidraw-plugin:新建绘图文件": false
     }
   },
-  "active": "29c7986a517eb526",
+  "active": "0226ce43f813614e",
   "lastOpenFiles": [
-    "Excalidraw/例13.21图.md",
     "高等数学/大观.md",
+    "高等数学/assets/大观/file-20260805174642933.pdf",
+    "Excalidraw/例13.21图.md",
     "未命名.md",
     "高等数学/渐近线.md",
     "Excalidraw/数学大观.md",
@@ -377,7 +251,6 @@
     "高等数学/assets/求导公式",
     "高等数学/assets/不等式大合集/file-20261201114620683.png",
     "高等数学/assets/不等式大合集",
-    "高等数学/定积分性质.md",
     "assets/线性结构/file-20261107050606717.png",
     "assets/线性结构/file-20261107050549654.png",
     "assets/线性结构/file-20261107050225439.png",
@@ -389,7 +262,6 @@
     "408/assets/万维网www",
     "408/assets/电子邮件",
     "408/assets/FTP",
-    "408/assets/DNS",
     "未命名.canvas"
   ]
 }
