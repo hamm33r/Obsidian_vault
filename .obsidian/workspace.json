@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "b6ed5c0017938db2",
+        "id": "7c78900b4b7ad255",
         "type": "tabs",
         "children": [
           {
-            "id": "192c45dfa6a80b19",
+            "id": "2235c2e6f838b7e0",
             "type": "leaf",
             "state": {
-              "type": "pdf",
+              "type": "markdown",
               "state": {
-                "file": "高等数学/assets/大观/file-20260805174642933.pdf",
-                "page": 1,
-                "zoom": 1
+                "file": "英语大作文模板.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-file-text",
-              "title": "file-20260805174642933"
+              "icon": "lucide-file",
+              "title": "英语大作文模板"
             }
           }
         ]
@@ -171,7 +171,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "高等数学/assets/大观/file-20260805174642933.pdf",
+                "file": "英语大作文模板.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -213,11 +213,12 @@
       "obsidian-excalidraw-plugin:新建绘图文件": false
     }
   },
-  "active": "192c45dfa6a80b19",
+  "active": "2235c2e6f838b7e0",
   "lastOpenFiles": [
+    "英语大作文模板.md",
+    "高等数学/assets/大观/file-20260805174642933.pdf",
     "高等数学/大观.md",
     "高等数学/基本积分公式.md",
-    "高等数学/assets/大观/file-20260805174642933.pdf",
     "线性代数/秩1方阵.md",
     "线性代数/递推型行列式.md",
     "线性代数/多个列向量的线性组合.md",
@@ -241,7 +242,6 @@
     "线性代数/常用矩阵的特征值与特征向量.md",
     "线性代数/主子式.md",
     "线性代数/特征值的性质.md",
-    "线性代数/两个方程组的公共解与同解方程组的区别.md",
     "高等数学/assets/多元函数的可微/file-20261215143835227.png",
     "高等数学/assets/多元函数的可微/file-20261215143809830.png",
     "高等数学/assets/多元函数的可微/file-20261215143655146.png",
